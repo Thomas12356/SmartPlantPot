@@ -10,7 +10,7 @@ The system monitors plant conditions in real time and automatically waters the p
 
 ### Complete System
 
-<img width="700" alt="SmartPlantPot assembled prototype" src="https://github.com/user-attachments/assets/1255aa40-b525-4b84-9c13-8d3f5cad34ab" />
+<img width="700" alt="IMG_9851" src="https://github.com/user-attachments/assets/77e5ed50-ec8a-4113-9a55-d748c00617fe" />
 
 The assembled prototype, including the plant pot, water reservoir and automatic irrigation system.
 
