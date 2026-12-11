@@ -6,7 +6,18 @@ An IoT plant pot system that monitors a plant and helps keep it watered.
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/f0f628e5-00de-4925-bb25-5cfc8558042d" />
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/9b67d1c8-c47e-4dd6-ba1a-6bf553e2e07c" />
 
+## System Architecture
 
+```mermaid
+flowchart TD
+    A[Soil Moisture Sensor] --> D[ESP32 Microcontroller]
+    B[Temperature and Humidity Sensor] --> D
+    D --> E[Automatic Watering Logic]
+    E --> F[Pump Control Circuit]
+    F --> G[Water Pump]
+    D <-->|Wi-Fi| H[Web Dashboard]
+    H <--> I[User]
+```
 
 ## About
 
