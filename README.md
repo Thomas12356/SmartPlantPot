@@ -5,10 +5,27 @@ An ESP32-based IoT plant monitoring and automatic irrigation system, combining e
 
 The system monitors plant conditions in real time and automatically waters the plant when required, incorporating sensor calibration, hysteresis, fault detection and pump safety mechanisms.
 
-## Prototype
 
-<img width="400" alt="SmartPlantPot hardware prototype" src="https://github.com/user-attachments/assets/1255aa40-b525-4b84-9c13-8d3f5cad34ab" />
-<img width="400" alt="Prototype electronics and sensors" src="https://github.com/user-attachments/assets/f0f628e5-00de-4925-bb25-5cfc8558042d" />
+## Hardware Prototype
+
+### Complete System
+
+<img width="700" alt="SmartPlantPot assembled prototype" src="https://github.com/user-attachments/assets/1255aa40-b525-4b84-9c13-8d3f5cad34ab" />
+
+The assembled prototype, including the plant pot, water reservoir and automatic irrigation system.
+
+### Electronics and Sensors
+
+<img width="400" alt="ESP32 control circuitry and sensors" src="https://github.com/user-attachments/assets/f0f628e5-00de-4925-bb25-5cfc8558042d" />
+
+The ESP32-based control circuitry, including the soil moisture, temperature and humidity sensors.
+
+## Web Dashboard
+
+<img width="800" alt="SmartPlantPot web dashboard" src="https://github.com/user-attachments/assets/9b67d1c8-c47e-4dd6-ba1a-6bf553e2e07c" />
+
+The locally hosted web interface provides real-time sensor monitoring, system configuration and manual pump control.
+
 
 ## Web Dashboard
 
