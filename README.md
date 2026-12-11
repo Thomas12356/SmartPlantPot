@@ -2,7 +2,10 @@
 
 An IoT plant pot system that monitors a plant and helps keep it watered.
 
-<img width="1013" height="701" alt="image" src="https://github.com/user-attachments/assets/9b67d1c8-c47e-4dd6-ba1a-6bf553e2e07c" />
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/1255aa40-b525-4b84-9c13-8d3f5cad34ab" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/f0f628e5-00de-4925-bb25-5cfc8558042d" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9b67d1c8-c47e-4dd6-ba1a-6bf553e2e07c" />
+
 
 
 ## About
