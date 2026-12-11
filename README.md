@@ -22,14 +22,10 @@ The ESP32-based control circuitry, including the soil moisture, temperature and 
 
 ## Web Dashboard
 
-<img width="800" alt="SmartPlantPot web dashboard" src="https://github.com/user-attachments/assets/9b67d1c8-c47e-4dd6-ba1a-6bf553e2e07c" />
+<img width="400" alt="SmartPlantPot web dashboard" src="https://github.com/user-attachments/assets/9b67d1c8-c47e-4dd6-ba1a-6bf553e2e07c" />
 
 The locally hosted web interface provides real-time sensor monitoring, system configuration and manual pump control.
 
-
-## Web Dashboard
-
-<img width="800" alt="SmartPlantPot web dashboard" src="https://github.com/user-attachments/assets/9b67d1c8-c47e-4dd6-ba1a-6bf553e2e07c" />
 
 ## System Architecture
 
